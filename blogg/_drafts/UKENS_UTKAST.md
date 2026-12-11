@@ -1,39 +1,38 @@
-# Ukens utkast – klargjort 4. desember 2026 (publiseringsdato man 7. desember 2026 kl. 08:00)
+# Ukens utkast – publisering mandag 14. desember 2026
 
-## Tittel
-**NO:** Hoste hos barn om vinteren: hva er vanlig – og når bør du kontakte lege?
-**EN:** Coughs in children in winter: what is normal – and when to see a doctor in Norway
+**Tittel:** Alkohol i julebordsesongen: hvor mye er for mye – og når bør du snakke med fastlegen?
+**EN:** Alcohol and the julebord season in Norway: how much is too much – and when to talk to your GP
 
-## Målgruppe og SEO
-- Primær 2 (den bekymrede førstegangssøkeren) + sekundær: barnefamilier og engelsktalende innflyttere.
-- Tema 4 – Familie og barn (mest overdue; sist brukt 2. november).
-- Nøkkelord NO: hoste hos barn, barn hoster om natten, falsk krupp, bjeffende hoste barn, når kontakte lege hoste barn, legevakt Drammen, fastlege Drammen.
-- Nøkkelord EN: child cough Norway, croup child Norway, child coughing at night, English speaking GP Drammen, legevakt Drammen.
+**Kategori:** Tema 6 – Forebygging og livsstil (mest forfalt; sist brukt 9. nov)
+**Målgruppe:** Primær 2 (voksne som googler «drikker jeg for mye?») + engelsktalende innflyttere
+**SEO-nøkkelord:** alkohol julebord, hvor mye alkohol er for mye, alkoholenhet, drikker jeg for mye, alkoholforgiftning 113, snakke med fastlegen om alkohol, fastlege Drammen
 
 ## Sammendrag
-1. Hoste er svært vanlig og som regel ufarlig hos småbarn om vinteren; kan henge igjen i uker etter en forkjølelse (Helsenorge).
-2. Hjemmeråd: rikelig drikke, hevet hodeende, kjølig soverom, ro – og ikke reseptfri hostemedisin til barn under 6 år uten avtale med lege.
-3. «Bjeffende» nattehoste (falsk krupp): ta barnet opp, kjølig/fuktig luft ved åpent vindu eller ute, kald damp, bli hos barnet (FHI/NHI).
-4. Tydelig triage i tre nivåer: fastlege (hoste > 4 uker, feber > 2–3 dager), 116 117 samme dag (under 3 mnd, slapp, rask/anstrengt pust, inndragninger), 113 (store pustevansker, blå/grå rundt munnen, sikling, fremmedlegeme).
-5. Hoste og barnehage (allmenntilstanden avgjør), kort oppsummering og soft CTA mot Hotvet (fastlege for hele familien, Rosenkrantzgata 75).
+1. Helsedirektoratet anbefaler at alkoholinntaket er så lavt som mulig; Helsenorge sier det ikke finnes noen trygg nedre grense.
+2. En alkoholenhet er ca. 12 g ren alkohol (liten pils, glass vin, 4 cl brennevin); promillen synker ca. 0,15 i timen – mulig promille morgenen etter.
+3. Praktiske råd for julebordsesongen (OUS): spis, vann ved siden av, lavere styrke, «hvite dager», ikke som trøst + callout om alkohol og medisiner.
+4. 113-sjekkliste ved mistanke om alkoholforgiftning (RUSinfo), stabilt sideleie, 116 117 ved tvil.
+5. Varselsignaler (Helsenorge) og hvorfor fastlegen er et trygt sted å starte – RUSinfo 915 08 588 og Ivareta 800 40 567 for anonym hjelp. Soft CTA mot Hotvet, Rosenkrantzgata 75.
 
-## Filer
-- NO: `/blogg/hoste-hos-barn-vinter-nar-kontakte-lege.html`
-- EN: `/blogg/cough-in-children-winter-when-to-see-doctor-en.html`
-- Arkivkopier: `/blogg/_drafts/` (samme filnavn)
-- Endret i tillegg: `/blogg/index.html` (nytt kort øverst + BlogPosting), `/blogg/index_en.html` (nytt kort øverst + BlogPosting), `/sitemap.xml` (to nye <url>-blokker, nå 105 URL-er), `/TOPIC_QUEUE.md` (ny rad 7. des + idélista)
-- Validert: sitemap.xml parser som XML, all JSON-LD i begge artikler og begge indekser parser, ingen døde interne lenker.
+## Filer (publiseringsklare)
+- NO: `/blogg/alkohol-julebord-hvor-mye-er-for-mye.html` (ca. 1 085 ord)
+- EN: `/blogg/alcohol-christmas-party-season-norway-en.html`
+- Kopier i `/blogg/_drafts/`
+- Endret: `blogg/index.html`, `blogg/index_en.html` (nytt kort øverst + BlogPosting i JSON-LD), `sitemap.xml` (2 nye URL-er, lastmod 2026-12-14), `TOPIC_QUEUE.md`
+- Validert: sitemap parser som XML (107 URL-er), all JSON-LD parser, ingen brutte interne lenker.
 
 ## Kilder sitert
-- Helsenorge – Hoste hos barn: https://www.helsenorge.no/sykdom/lunger-og-luftveier/hoste-hos-barn/
-- NHI – Falsk krupp: https://nhi.no/sykdommer/barn/infeksjoner/falsk-krupp
-- NHI – Førstehjelp ved falsk krupp: https://nhi.no/forstehjelp/luftveier/falsk-krupp-forstehjelp
-- FHI – Når barnet ditt har kraftig hoste (PDF, 09/2023): https://www.fhi.no/contentassets/d3df605e43ca4f4e92bf0de7c82a2bb3/bokmal_nar-barnet-ditt-har-kraftig-host2.pdf
+- Helsedirektoratet – Alkohol (Utviklingen i norsk kosthold 2025): https://www.helsedirektoratet.no/rapporter/utviklingen-i-norsk-kosthold-2025/energi-og-naeringsstoffer/alkohol
+- Helsenorge – Alkohol og helse: https://www.helsenorge.no/alkohol/alkohol-og-helse/
+- NHI – Alkohol og helserisiko: https://nhi.no/sykdommer/psykisk-helse/alkohol/alkohol-risikosoner
+- NHI – Fakta om alkohol: https://nhi.no/sykdommer/psykisk-helse/alkohol/alkohol-fakta
+- Oslo universitetssykehus – Alkoholbruk og helse (PDF): https://oslo-universitetssykehus.no/48e806/contentassets/8707e7d1cf9d4adab711b3dc65c19c56/Alkoholbruk-og-helse-brosjyre.pdf
+- RUSinfo – Alkohol (PDF): https://rusinfo.no/wp-content/uploads/2023/03/Alkohol_RUS-folder.pdf
 
 ## Bør faktasjekkes / vurderes før push
-- **Legegjennomlesning anbefales** – barn og pustevansker er medisinsk sensitivt. Spesielt triage-listene (116 117 vs 113).
-- «Falsk krupp» er brukt som folkelig betegnelse (samme praksis som «ørebetennelse» 2. nov). Behandling hos lege (bl.a. legemidler) er bevisst utelatt.
-- 113-punktet «sikler, klarer ikke å svelge, sitter oppreist» er hentet fra NHIs førstehjelpsside (alvorlig tilstand som kan forveksles med krupp) – uten å nevne diagnosen.
-- Feber-punktet «hjemme til feberfri» i barnehageavsnittet er en forenkling av FHIs råd – juster gjerne om dere ønsker annen ordlyd.
-- EN: «Norwegian nurseries normally cannot demand a doctor's note for ordinary colds» er gjenbrukt fra barnehage-artikkelen (21. sep) – ikke sjekket på nytt denne uken.
-- EN-versjonen er ~1150 ord inkl. CTA/kilder – litt over øvre grense; kan kortes om ønskelig.
+- **Legegjennomlesning anbefales** – rus er et sensitivt tema. Ordet «avhengighet» er bevisst unngått; varselsignalene er hentet fra Helsenorge.
+- **EN-fakta fra allmenn kunnskap, ikke fra sitert kilde:** promillegrense 0,2 ved bilkjøring, butikksalg kun opp til 4,7 %, ingen salg søndag/helligdager, UK-enhet 8 g / US ca. 14 g. Stemmer etter det jeg vet, men dobbeltsjekk gjerne.
+- **Telefonnumre:** RUSinfo 915 08 588 og Ivareta 800 40 567 (fra Helsenorge) – ring/sjekk gjerne én gang.
+- «Drammen legevakt er åpen hele døgnet, også i jula» – samme formulering som i tidligere artikler.
+- Tallet «85 % drakk alkohol siste år (2024)» er fra Helsedirektoratets kostholdsrapport.
+- Merk: `_redirects` har ikke .html→ren-URL-oppføringer for de nyeste artiklene (gjelder også tidligere uker) – ikke endret nå.
