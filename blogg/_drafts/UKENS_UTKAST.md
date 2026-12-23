@@ -1,38 +1,43 @@
-# Ukens utkast – publisering mandag 14. desember 2026
+# Ukens utkast – mandag 21. desember 2026
 
-**Tittel:** Alkohol i julebordsesongen: hvor mye er for mye – og når bør du snakke med fastlegen?
-**EN:** Alcohol and the julebord season in Norway: how much is too much – and when to talk to your GP
+**Status:** Klargjort for publisering 18. desember 2026. Ligger i /blogg/, indekser og sitemap er oppdatert. Gjenstår kun commit + push i GitHub Desktop.
 
-**Kategori:** Tema 6 – Forebygging og livsstil (mest forfalt; sist brukt 9. nov)
-**Målgruppe:** Primær 2 (voksne som googler «drikker jeg for mye?») + engelsktalende innflyttere
-**SEO-nøkkelord:** alkohol julebord, hvor mye alkohol er for mye, alkoholenhet, drikker jeg for mye, alkoholforgiftning 113, snakke med fastlegen om alkohol, fastlege Drammen
+## Tittel
+- **NO:** Hjerneslag: slik kjenner du igjen tegnene – og hvorfor du alltid skal ringe 113
+- **EN:** Stroke in Norway: how to recognise the signs – and why you should always call 113
 
-## Sammendrag
-1. Helsedirektoratet anbefaler at alkoholinntaket er så lavt som mulig; Helsenorge sier det ikke finnes noen trygg nedre grense.
-2. En alkoholenhet er ca. 12 g ren alkohol (liten pils, glass vin, 4 cl brennevin); promillen synker ca. 0,15 i timen – mulig promille morgenen etter.
-3. Praktiske råd for julebordsesongen (OUS): spis, vann ved siden av, lavere styrke, «hvite dager», ikke som trøst + callout om alkohol og medisiner.
-4. 113-sjekkliste ved mistanke om alkoholforgiftning (RUSinfo), stabilt sideleie, 116 117 ved tvil.
-5. Varselsignaler (Helsenorge) og hvorfor fastlegen er et trygt sted å starte – RUSinfo 915 08 588 og Ivareta 800 40 567 for anonym hjelp. Soft CTA mot Hotvet, Rosenkrantzgata 75.
+## Målgruppe og SEO
+- Primær 2 (bekymrede førstegangssøkere og pårørende som googler symptomer), sekundær: engelsktalende innflyttere i Drammen.
+- Tema 3 – Når ringer du hvem.
+- Nøkkelord NO: hjerneslag symptomer, prate smile løfte, drypp / TIA, ring 113 hjerneslag, tegn på hjerneslag, legevakt Drammen, fastlege Drammen.
+- Nøkkelord EN: stroke symptoms Norway, FAST test Norway, emergency number Norway 113, TIA mini-stroke, English speaking GP Drammen.
 
-## Filer (publiseringsklare)
-- NO: `/blogg/alkohol-julebord-hvor-mye-er-for-mye.html` (ca. 1 085 ord)
-- EN: `/blogg/alcohol-christmas-party-season-norway-en.html`
-- Kopier i `/blogg/_drafts/`
-- Endret: `blogg/index.html`, `blogg/index_en.html` (nytt kort øverst + BlogPosting i JSON-LD), `sitemap.xml` (2 nye URL-er, lastmod 2026-12-14), `TOPIC_QUEUE.md`
-- Validert: sitemap parser som XML (107 URL-er), all JSON-LD parser, ingen brutte interne lenker.
+## Sammendrag (5 linjer)
+1. Hjerneslag kommer plutselig og gjør ofte ikke vondt – derfor venter mange for lenge; hvert minutt teller.
+2. Huskeregelen PRATE – SMILE – LØFTE (Helsedirektoratets kampanje) + andre plutselige tegn (svekkelse, syn, svimmelhet, kraftig hodepine) → ring 113.
+3. Ikke vent til morgenen og ikke kjør selv; førstehjelp mens du venter, og noter tidspunktet symptomene startet.
+4. «Drypp»/TIA som går over er et varselsignal (ca. ti ganger økt risiko) → 113, eller 116 117 straks hvis det allerede har gått over.
+5. Fastlegen kan måle blodtrykk og følge opp risikofaktorer; soft CTA mot Hotvet i Rosenkrantzgata 75.
+
+## Filer
+- NO: `/blogg/hjerneslag-kjenn-tegnene-ring-113.html`
+- EN: `/blogg/stroke-signs-call-113-norway-en.html`
+- Arkivkopier: `/blogg/_drafts/` (samme filnavn)
+- Endret i tillegg: `/blogg/index.html` (nytt kort øverst + BlogPosting), `/blogg/index_en.html` (nytt kort øverst + BlogPosting), `/sitemap.xml` (2 nye <url>, nå 109 URL-er), `TOPIC_QUEUE.md` (ny rad 21. des + idélista).
+- Validert: sitemap parser som XML, all JSON-LD parser, alle interne lenker peker til eksisterende filer.
 
 ## Kilder sitert
-- Helsedirektoratet – Alkohol (Utviklingen i norsk kosthold 2025): https://www.helsedirektoratet.no/rapporter/utviklingen-i-norsk-kosthold-2025/energi-og-naeringsstoffer/alkohol
-- Helsenorge – Alkohol og helse: https://www.helsenorge.no/alkohol/alkohol-og-helse/
-- NHI – Alkohol og helserisiko: https://nhi.no/sykdommer/psykisk-helse/alkohol/alkohol-risikosoner
-- NHI – Fakta om alkohol: https://nhi.no/sykdommer/psykisk-helse/alkohol/alkohol-fakta
-- Oslo universitetssykehus – Alkoholbruk og helse (PDF): https://oslo-universitetssykehus.no/48e806/contentassets/8707e7d1cf9d4adab711b3dc65c19c56/Alkoholbruk-og-helse-brosjyre.pdf
-- RUSinfo – Alkohol (PDF): https://rusinfo.no/wp-content/uploads/2023/03/Alkohol_RUS-folder.pdf
+- Helsedirektoratet – Hjerneslag: https://www.helsedirektoratet.no/forebygging-diagnose-og-behandling/diagnose-og-behandling/hjerneslag
+- Helsedirektoratet – Nasjonal faglig retningslinje, TIA: https://www.helsedirektoratet.no/retningslinjer/hjerneslag/akuttfasen-undersokelse-og-behandling-ved-hjerneslag/transitorisk-iskemisk-anfall-tia
+- Helsenorge – Hva er hjerneslag?: https://www.helsenorge.no/sykdom/hjerneslag/hjerneslag-arsaker/
+- Helsenorge – Behandling etter hjerneslag: https://www.helsenorge.no/sykdom/hjerneslag/hjerneslag-behandling/
+- NHI – Førstehjelp ved hjerneslag: https://nhi.no/forstehjelp/hode-og-rygg/hjerneslag
+- NHI – Forebygging av hjerneslag: https://nhi.no/sykdommer/hjernenervesystem/hjerneslag-og-blodninger/hjerneslag-forebygging
 
 ## Bør faktasjekkes / vurderes før push
-- **Legegjennomlesning anbefales** – rus er et sensitivt tema. Ordet «avhengighet» er bevisst unngått; varselsignalene er hentet fra Helsenorge.
-- **EN-fakta fra allmenn kunnskap, ikke fra sitert kilde:** promillegrense 0,2 ved bilkjøring, butikksalg kun opp til 4,7 %, ingen salg søndag/helligdager, UK-enhet 8 g / US ca. 14 g. Stemmer etter det jeg vet, men dobbeltsjekk gjerne.
-- **Telefonnumre:** RUSinfo 915 08 588 og Ivareta 800 40 567 (fra Helsenorge) – ring/sjekk gjerne én gang.
-- «Drammen legevakt er åpen hele døgnet, også i jula» – samme formulering som i tidligere artikler.
-- Tallet «85 % drakk alkohol siste år (2024)» er fra Helsedirektoratets kostholdsrapport.
-- Merk: `_redirects` har ikke .html→ren-URL-oppføringer for de nyeste artiklene (gjelder også tidligere uker) – ikke endret nå.
+- **Legegjennomlesning anbefales** – akutt og medisinsk sensitivt tema (ikke i kategorien som krever signert godkjenning).
+- Rådet ved drypp som *allerede har gått over*: artikkelen sier «ring 116 117 med en gang, eller 113 hvis du er i tvil». Kildene sier rask utredning/akutt innleggelse – en lege bør bekrefte at dette er riktig formulering for Drammen.
+- «Ring heller enn å kjøre selv» og «noter tidspunktet» er utledet av kildene (NHI: ikke vent til morgenen; Helsenorge: behandling avhenger av tid siden symptomstart), ikke ordrett sitert.
+- EN: «say "English" at the start of the call» – sjekk at dette stemmer med hvordan 113-sentralen faktisk håndterer engelsk.
+- EN: utsagnet om at alle registrert i folkeregisteret har rett til fastlege er forenklet.
+- «Synsproblemer – f.eks. dobbeltsyn eller synstap på ett øye» (NO) er en konkretisering av Helsenorges «synsproblemer»/NHIs «synstap».
